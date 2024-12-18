@@ -1,5 +1,3 @@
-## Project Solution
-
 ### Exercise 1.1
 
 Markowitz Optimization Model (a.k.a **Mean-Variance Model**) has two built-in models: **MwV** and **MwER**.  
