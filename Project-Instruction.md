@@ -1,5 +1,3 @@
-## Project Instructions
-
 ### **Project Topic: Markowitz Model with Side Constraints**
 
 In this project, we apply the Mean-Variance Markowitz models for portfolio selection, considering the returns of `n=20` assets observed in the period 01/2004–11/2006 (`MARKOWITZ-DATA20.xlsx`). We study the effect on the empirical construction of the Efficient Frontier given by including additional portfolio constraints in the optimization model.
