@@ -1,5 +1,3 @@
-# Home
-
 ## Welcome to the Project Wiki!
 
 This wiki serves as the main guide for the **Financial Optimisation and Asset Management course Project**. It will help you understand the project’s purpose, how it works, and guide you through the various steps involved in completing or using the project.
