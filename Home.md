@@ -1,79 +1,21 @@
-## Project Solution
+# Home
 
-### Exercise 1.1
+## Welcome to the Project Wiki!
 
-Markowitz Optimization Model (a.k.a **Mean-Variance Model**) has two built-in models: **MwV** and **MwER**.  
-In Exercise 1.1, we are asked to construct the model for **MwV**, where the portfolio variance is minimized while fixing the expected return.
+This wiki serves as the main guide for the **Financial Optimisation and Asset Management course Project**. It will help you understand the project’s purpose, how it works, and guide you through the various steps involved in completing or using the project.
 
-The mathematical formulation is as follows:
+### Project Overview
 
-$$
-\min_X \sum_{j=1}^{n} \sigma_j^2 X_j^2 + 2 \sum_{i=1}^n \sum_{j>i} \sigma_{ij} X_i X_j
-$$
+**Markowitz Portfolio Optimization Project** is a financial analysis project that focuses on optimizing an investment portfolio using the Markowitz model. The objective of this project is to construct the efficient frontier for a set of assets, allowing us to determine the best portfolio with the maximum return for a given level of risk and the minimum risk for a given level of return. We aim to apply this optimization model to real financial data to analyze how different combinations of assets affect portfolio performance, ultimately helping investors make better decisions based on their risk-return preferences.
 
-Subject to:  
+This project aims to:
+- Compute expected returns for a set of assets.
+- Calculate the variance-covariance matrix for the asset returns.
+- Formulate and solve the Markowitz model to find the maximum and minimum expected returns for an efficient portfolio.
+- Determine optimal portfolios for different fixed expected returns and analyze the effect of portfolio constraints.
+- Plot and compare the Efficient Frontier for different portfolio configurations.
 
-$$
-\sum_{j=1}^{n} X_j = 1 \tag{1.1.2}
-$$
+### Table of Contents
 
-$$
-\sum_{j=1}^{n} E(R_j) X_j = \mu \tag{1.1.3}
-$$
-
-$$
-X_j \geq 0, \quad j = 1, 2, \ldots, n
-$$
-
-**Where:**
-- Equation **(1.1.2)** is the **Portfolio Constraint**.
-- Equation **(1.1.3)** ensures the **expected return** $E(R)$ equals the fixed value $\mu$.
-- The final constraint $X_j≥0$ ensures **short-selling is not allowed** (non-negativity constraint).
-
----
-
-### Exercise 1.2
-
-In this exercise, we include the **cardinality constraint**, which imposes an upper bound on how many assets we want to include in our portfolio.
-
-The updated formulation becomes:
-
-$$
-\min_X \sum_{j=1}^{n} \sigma_j^2 X_j^2 + 2 \sum_{i=1}^n \sum_{j>i} \sigma_{ij} X_i X_j
-$$
-
-Subject to:
-
-$$
-\sum_{j=1}^{n} X_j = 1
-$$
-
-$$
-\sum_{j=1}^{n} E(R_j) X_j = \mu
-$$
-
-$$
-X_j \geq 0, \quad j = 1, 2, \ldots, n
-$$
-
-Additional Constraints: 
-
-$$
-X_j \leq z_j, \quad j = 1, 2, \ldots, n
-$$
-
-$$
-\sum_{j=1}^{n} z_j \leq k
-$$
-
-$$
-z_j \in \{0, 1\}, \quad j = 1, 2, \ldots, n
-$$
-
-**Explanation:**
-- $z_j$ is a **binary decision variable** to ensure that asset $j$ is either included or excluded.
-- $\sum_{j=1}^{n} z_j \leq k$: The sum of all $z_j$'s must be less than or equal to the desired number of assets $k$.
-
----
-
-
+1. [Project Instructions](Project-Instruction)  
+2. [Project Solution](Project-Solution)
