@@ -57,19 +57,19 @@ $$
 Additional Constraints: 
 
 $$
-X_j \leq z_j, \quad j = 1, 2, \ldots, n
+X_j \leq Y_j, \quad j = 1, 2, \ldots, n
 $$
 
 $$
-\sum_{j=1}^{n} z_j \leq k
+\sum_{j=1}^{n} Y_j \leq k
 $$
 
 $$
-z_j \in \{0, 1\}, \quad j = 1, 2, \ldots, n
+Y_j \in \{0, 1\}, \quad j = 1, 2, \ldots, n
 $$
 
 **Explanation:**
-- $z_j$ is a **binary decision variable** to ensure that asset $j$ is either included or excluded.
-- $\sum_{j=1}^{n} z_j \leq k$: The sum of all $z_j$'s must be less than or equal to the desired number of assets $k$.
+- $Y_j$ is a **binary decision variable** to ensure that asset $j$ is either included or excluded.
+- $\sum_{j=1}^{n} Y_j \leq k$: The sum of all $Y_j$'s must be less than or equal to the desired number of assets $k$.
 
 ---
