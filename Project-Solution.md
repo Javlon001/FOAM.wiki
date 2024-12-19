@@ -84,6 +84,7 @@ In the same method, by replacing the Maximise with Minimise, the minimum Expecte
 
 ![Alt](https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/Portfolio_Weights_for_ER_min.png)
 
+### Exercise 2.2
 Afterwards, the 5 evenly spaced expected returns in the range (ER_min, ER_max) are specified, with mu1 being ER_min and mu5 being ER_mx. Thereafter, by iteration the asset weights in constructed portfolio for each µ are found and plotted as follows:
 
 <p align="center">
@@ -92,5 +93,12 @@ Afterwards, the 5 evenly spaced expected returns in the range (ER_min, ER_max) a
   <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu4_weights.png" width="33%" />
 </p>
 
+### Exercise 2.3
+In the previous exercise we did not impose upper bound to how many assets we want in our portfolio. In this exercise, we want only two assets in our portfolios for each value of µ. That is, we are introducing cardinality constraint. 
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu2_weights with k=2.png" width="33%" />
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu3_weights with k=2.png" width="33%" />
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu4_weights with k=2.png" width="33%" />
+</p>
 
