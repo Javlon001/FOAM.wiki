@@ -87,9 +87,9 @@ In the same method, by replacing the Maximise with Minimise, the minimum Expecte
 Afterwards, the 5 evenly spaced expected returns in the range (ER_min, ER_max) are specified, with mu1 being ER_min and mu5 being ER_mx. Thereafter, by iteration the asset weights in constructed portfolio for each µ are found and plotted as follows:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/mu2_weights.png" width="33%" />
-  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/mu3_weights.png" width="33%" />
-  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/mu4_weights.png" width="33%" />
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu2_weights.png" width="33%" />
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu3_weights.png" width="33%" />
+  <img src="https://raw.githubusercontent.com/Javlon001/FOAM/main/Analysis/P_mu4_weights.png" width="33%" />
 </p>
 
 
